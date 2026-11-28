@@ -10,7 +10,7 @@ We do not ask for your name, email, location, contacts or photos, and the game h
 
 ## Advertising
 
-The game shows ads to stay free. Ads are served by AppLovin MAX and the ad networks it works with (for example Google AdMob, Unity Ads and Meta Audience Network). To show and measure ads, these partners may collect your device's advertising ID, IP address, device model, operating system version, language and how you interact with ads. They may use this data for personalized ads where the law allows it. When required (for example in the EEA, the UK and some US states), the game asks for your consent before personalized ads are shown, and you can change your choice later in the game settings. You can also reset or delete your advertising ID in your Android settings. AppLovin's privacy policy: https://www.applovin.com/privacy/
+The game shows ads to stay free. Ads are served by Google AdMob and, through AdMob mediation, by partner ad networks (for example AppLovin, Unity Ads and Meta Audience Network). To show and measure ads and to prevent fraud, these partners may collect your device's advertising ID, IP address (approximate location), device model, operating system version, language, crash and performance data, and how you interact with ads. They may use this data for personalized ads where the law allows it. When required (for example in the EEA, the UK and some US states), the game asks for your consent before personalized ads are shown, and you can change your choice later in the game settings. You can also reset or delete your advertising ID in your Android settings. How Google uses this data: https://policies.google.com/technologies/partner-sites
 
 ## Purchases
 
@@ -50,7 +50,7 @@ SleepyPibbleDev@gmail.com
 
 ## Реклама
 
-Игра бесплатна благодаря рекламе. Рекламу показывает AppLovin MAX и подключённые к нему рекламные сети (например, Google AdMob, Unity Ads, Meta Audience Network). Чтобы показывать и измерять рекламу, партнёры могут получать рекламный идентификатор устройства, IP-адрес, модель устройства, версию ОС, язык и сведения о взаимодействии с рекламой. Там, где это разрешено законом, данные могут использоваться для персонализированной рекламы. Если закон требует согласия (например, в ЕЭЗ, Великобритании и некоторых штатах США), игра спросит его до показа персонализированной рекламы, а изменить выбор можно позже в настройках игры. Рекламный идентификатор можно сбросить или удалить в настройках Android. Политика AppLovin: https://www.applovin.com/privacy/
+Игра бесплатна благодаря рекламе. Рекламу показывает Google AdMob и через медиацию AdMob партнёрские рекламные сети (например, AppLovin, Unity Ads, Meta Audience Network). Чтобы показывать и измерять рекламу и защищаться от мошенничества, партнёры могут получать рекламный идентификатор устройства, IP-адрес (приблизительное местоположение), модель устройства, версию ОС, язык, данные о сбоях и производительности, а также сведения о взаимодействии с рекламой. Там, где это разрешено законом, данные могут использоваться для персонализированной рекламы. Если закон требует согласия (например, в ЕЭЗ, Великобритании и некоторых штатах США), игра спросит его до показа персонализированной рекламы, а изменить выбор можно позже в настройках игры. Рекламный идентификатор можно сбросить или удалить в настройках Android. Как Google использует эти данные: https://policies.google.com/technologies/partner-sites
 
 ## Покупки
 
